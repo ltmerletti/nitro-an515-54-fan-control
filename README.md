@@ -1,4 +1,13 @@
-# Max fans on Linux Mint (Acer Nitro)
+# Acer Nitro fan control on Linux
+
+This repository contains two separate tools for Acer Nitro laptops:
+
+- **Mint panel control:** the Auto/Max firmware toggle described below.
+- **[NitroFan server backend](server-backend/README.md):** a guarded NBFC-based daemon with automatic control, a socket API, and recovery safeguards.
+
+The two tools use different control paths; do not run both at once. The server backend has its own setup and validation requirements.
+
+## Max fans on Linux Mint (Acer Nitro)
 
 Adds a fan button to the Linux Mint panel, next to the battery icon. Click it
 and choose **Auto** or **Max**. The button shows which mode is on, and the menu
